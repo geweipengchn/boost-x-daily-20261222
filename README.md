@@ -1,8 +1,6 @@
 # Boost X Daily — 2026-12-22 Entry
 
-[![Rank](https://make.fun/bounty/boost-x-daily-20261221-2000/rank.svg?repo=geweipengchn/boost-x-daily-20261222)](https://make.fun/bounty/boost-x-daily-20261221-2000)
-[![Reward](https://make.fun/bounty/boost-x-daily-20261221-2000/reward.svg?repo=geweipengchn/boost-x-daily-20261222)](https://make.fun/bounty/boost-x-daily-20261221-2000)
-[![Competition](https://make.fun/bounty/boost-x-daily-20261221-2000/competition.svg?repo=geweipengchn/boost-x-daily-20261222)](https://make.fun/bounty/boost-x-daily-20261221-2000)
+[![make.fun · boost-x-daily-20261221-2000](https://make.fun/badge/boost-x-daily-20261221-2000.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261221-2000) [![rank](https://make.fun/badge/boost-x-daily-20261221-2000/geweipengchn/boost-x-daily-20261222/rank.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261221-2000) [![reward](https://make.fun/badge/boost-x-daily-20261221-2000/geweipengchn/boost-x-daily-20261222/reward.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261221-2000)
 
 Entry for the make.fun bounty
 [`boost-x-daily-20261221-2000`](https://make.fun/bounty/boost-x-daily-20261221-2000),
